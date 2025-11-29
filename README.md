@@ -1,0 +1,2 @@
+# HASH-CORE
+core zip
